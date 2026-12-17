@@ -1,0 +1,17 @@
+# Raw data (download from Kaggle; see README)
+data/
+*.csv
+*.csv.gz
+*.zip
+
+# Intermediate artifacts
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
